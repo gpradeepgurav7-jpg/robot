@@ -27,3 +27,31 @@ You can also run the example test from VS Code:
 - `robot_framework_project/tests/ExampleTest.robot` — sample test suite
 - `.vscode/settings.json` — configured workspace Python interpreter
 - `.vscode/tasks.json` — task to run the sample Robot test
+
+# Robot Framework Login Automation
+
+## Setup
+
+Create Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+Activate
+
+```bash
+.venv\Scripts\activate
+```
+
+Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+Run Tests
+
+```bash
+robot tests/login_test.robot
+```
