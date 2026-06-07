@@ -1,0 +1,21 @@
+# Virtual Environment
+.venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Robot Framework Reports
+log.html
+report.html
+output.xml
+
+# Screenshots
+*.png
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db# Virtual Environment
